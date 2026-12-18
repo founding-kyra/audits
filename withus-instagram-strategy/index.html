@@ -294,6 +294,11 @@ a{color:inherit}
 .next ol{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:12px}
 .next li{border:1px solid var(--line);border-radius:.75rem;padding:22px;background:var(--ink);display:grid;gap:10px;align-content:start;font-size:14px;color:var(--mid);line-height:1.5}
 .next li b{font:500 22px/1 var(--display);color:var(--chalk)}
+.next li.go{background:var(--chalk);border-color:var(--chalk);color:var(--ink)}
+.next li.go b{color:var(--ink)}
+.next li.go a{font:500 15px/1.35 var(--display);text-decoration:none;color:var(--ink);min-height:44px;display:block}
+.next li.go a::after{content:" →"}
+.next li.go:hover{background:var(--pebble);border-color:var(--pebble)}
 @media (max-width:760px){.split{grid-template-columns:minmax(0,1fr)}.next ol{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 <section class="offer g" aria-labelledby="s7">
@@ -305,7 +310,7 @@ a{color:inherit}
     <div class="next">
       <span class="label">To start</span>
       <ol>
-        <li><b>1</b>Set up your monthly subscription</li>
+        <li class="go"><b>1</b><a href="https://buy.stripe.com/3cIfZg97Y8Ux0vreRg8N20r">Set up your monthly subscription</a></li>
         <li><b>2</b>Share the approved videos and any additional assets</li>
         <li><b>3</b>Pick the lead piece and who tells its story</li>
         <li><b>4</b>Pick a filming day and one weekly review slot</li>
